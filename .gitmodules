@@ -100,3 +100,6 @@
 [submodule "y4t2/Pruebas"]
 	path = y4t2/Pruebas
 	url = https://github.com/miermontoto/Pruebas
+[submodule "y1t2/MP"]
+	path = y1t2/MP
+	url = https://github.com/miermontoto/MP
